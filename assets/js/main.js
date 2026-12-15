@@ -18,7 +18,7 @@ const todayMatches = [
 ' },
     centerType: 'vs',
     watchText: 'شاهد البث',
-    watchUrl: 'https://shahid.mbc.net/ar/sports',
+    watchUrl: 'https://kooorasir.blogspot.com/2026/12/1-m3u8-2-3-0-loadstreambuttons0.html',
     footer: 'Shahid VIP',
   },
   {
