@@ -2,37 +2,6 @@
 const todayMatches = [
   {
     status: 'upcoming',
-    statusText: '18:00',
-    home: { name: 'الاتحاد السكندري', logo: 'ات' },
-    away: { name: 'القناة', logo: 'قن' },
-    centerType: 'vs',
-    watchText: 'شاهد البث',
-    watchUrl: 'https://www.onsport.tv/',
-    footer: 'ON Sport 1',
-  },
-  {
-    status: 'upcoming',
-    statusText: '18:00',
-    home: { name: 'سيراميكا كليوباترا', logo: 'سر' },
-    away: { name: 'وادي دجلة', logo: 'ود' },
-    centerType: 'vs',
-    watchText: 'شاهد البث',
-    watchUrl: 'https://www.onsport.tv/',
-    footer: 'ON Sport Max',
-  },
-  {
-    status: 'finished',
-    statusText: 'انتهت',
-    home: { name: 'ابو قير للاسمدة', logo: 'اب' },
-    away: { name: 'الجونة', logo: 'جو' },
-    centerType: 'score',
-    score: ['0', '0'],
-    watchText: 'الملخص',
-    watchUrl: '#',
-    footer: 'ON Sport',
-  },
-  {
-    status: 'upcoming',
     statusText: '21:00',
     home: {
       name: 'ريال مدريد',
@@ -44,7 +13,7 @@ const todayMatches = [
     },
     centerType: 'vs',
     watchText: 'شاهد البث',
-    watchUrl: 'https://shahid.mbc.net/ar/sports',
+    watchUrl: 'https://kooorasir.blogspot.com/2026/12/1-m3u8-2-3-0-loadstreambuttons0.html',
     footer: 'Shahid VIP',
   },
   {
@@ -60,7 +29,7 @@ const todayMatches = [
     },
     centerType: 'vs',
     watchText: 'شاهد البث',
-    watchUrl: 'https://shahid.mbc.net/ar/sports',
+    watchUrl: 'https://kooorasir.blogspot.com/2026/12/1-m3u8-2-3-0-loadstreambuttons0.html',
     footer: 'Shahid VIP',
   },
 ];
