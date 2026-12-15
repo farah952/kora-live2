@@ -10,17 +10,6 @@ const todayMatches = [
     watchUrl: 'https://www.onsport.tv/',
     footer: 'ON Sport 1',
   },
-    {
-    status: 'upcoming',
-    statusText: '21:00',
-    home: { name: 'ريال مدريد', logo: 'http://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg' },
-    away: { name: 'إشبيلية', logo: 'https://thumb.wikimedia.org/wikipedia/fr/thumb/5/5d/Logo_Villarreal_CF_2009.svg/1280px-Logo_Villarreal_CF_2009.svg.png?
-' },
-    centerType: 'vs',
-    watchText: 'شاهد البث',
-    watchUrl: 'https://kooorasir.blogspot.com/2026/12/1-m3u8-2-3-0-loadstreambuttons0.html',
-    footer: 'Shahid VIP',
-  },
   {
     status: 'upcoming',
     statusText: '18:00',
@@ -44,9 +33,15 @@ const todayMatches = [
   },
   {
     status: 'upcoming',
-    statusText: '20:00',
-    home: { name: 'برشلونة', logo: 'بر' },
-    away: { name: 'ريال سرقسطة', logo: 'رس' },
+    statusText: '21:00',
+    home: {
+      name: 'ريال مدريد',
+      logo: 'https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg'
+    },
+    away: {
+      name: 'إشبيلية',
+      logo: 'https://upload.wikimedia.org/wikipedia/en/3/3b/Sevilla_FC_logo.svg'
+    },
     centerType: 'vs',
     watchText: 'شاهد البث',
     watchUrl: 'https://shahid.mbc.net/ar/sports',
@@ -55,14 +50,27 @@ const todayMatches = [
   {
     status: 'upcoming',
     statusText: '20:00',
-    home: { name: 'إشبيلية', logo: 'إش' },
-    away: { name: 'كارناتاكا', logo: 'كر' },
+    home: {
+      name: 'برشلونة',
+      logo: 'https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg'
+    },
+    away: {
+      name: 'ريال سرقسطة',
+      logo: 'https://upload.wikimedia.org/wikipedia/en/8/8c/Real_Zaragoza_logo.svg'
+    },
     centerType: 'vs',
     watchText: 'شاهد البث',
     watchUrl: 'https://shahid.mbc.net/ar/sports',
     footer: 'Shahid VIP',
   },
 ];
+
+function renderTeamLogo(logo) {
+  if (logo && logo.startsWith('http')) {
+    return `<img src="${logo}" alt="logo" loading="lazy">`;
+  }
+  return logo;
+}
 
 function renderTodayMatches() {
   const container = document.getElementById('matchesList');
@@ -91,7 +99,7 @@ function renderTodayMatches() {
       </div>
       <div class="match-body">
         <div class="team">
-          <div class="team-logo">${match.home.logo}</div>
+          <div class="team-logo">${renderTeamLogo(match.home.logo)}</div>
           <span class="team-name">${match.home.name}</span>
         </div>
         <div class="match-center">
@@ -99,7 +107,7 @@ function renderTodayMatches() {
           ${watchHtml}
         </div>
         <div class="team">
-          <div class="team-logo">${match.away.logo}</div>
+          <div class="team-logo">${renderTeamLogo(match.away.logo)}</div>
           <span class="team-name">${match.away.name}</span>
         </div>
       </div>
